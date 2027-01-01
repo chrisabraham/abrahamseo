@@ -1,14 +1,14 @@
 # Abraham SEO
 
-> Abraham SEO is the SEO-only practice of Chris Abraham, an independent SEO consultant in Arlington, Virginia: technical SEO audits, indexing repair, site migrations, schema, site speed, and SEO tune-ups. Building websites since 1994 and doing SEO since 1998. AI search visibility (AEO/GEO) is a separate practice at https://gerris.ai/.
+> Abraham SEO is the traditional SEO practice of Chris Abraham, an independent SEO consultant in Arlington, Virginia: technical SEO audits, indexing repair, on-page optimization, internal linking, link earning, local SEO and Google Maps, site migrations, and SEO tune-ups. Building websites since 1994 and doing SEO since 1998.
 
 Contact: cabraham@gmail.com, https://calendly.com/chrisabraham/30 (book a 30 minute call), or https://www.upwork.com/freelancers/chrisjabraham. Full-service consulting site: https://christopherabraham.com/.
 
 ## Pages
 
-- [Home](https://abrahamseo.com/): SEO help from Chris Abraham, doing SEO since 1998 — what Abraham SEO is, the problems it solves, and the Upwork record.
-- [SEO services](https://abrahamseo.com/services/): Technical SEO audits, indexing repair, site migrations and 301 redirects, Core Web Vitals, SEO tune-ups, and monthly retainers, each framed as the question clients ask.
+- [Home](https://abrahamseo.com/): Traditional SEO help from Chris Abraham, doing SEO since 1998 — what Abraham SEO is, the problems it solves, and the Upwork record.
+- [SEO services](https://abrahamseo.com/services/): Technical SEO audits, indexing repair, on-page optimization, internal linking, link earning, local SEO, site migrations and 301 redirects, Core Web Vitals, SEO tune-ups, and monthly retainers, each framed as the question clients ask.
 - [About Chris Abraham](https://abrahamseo.com/about/): The record: websites since 1994, SEO since 1998, New Media Strategies, Edelman, Abraham Harrison, Reputation.com, Gerris Corp.
-- [SEO questions](https://abrahamseo.com/faq/): What an SEO consultant costs, how long SEO takes, what a technical audit includes, why a site is not showing up on Google, and ranking guarantees.
+- [SEO questions](https://abrahamseo.com/faq/): What an SEO consultant costs, how long SEO takes, what a technical audit includes, why a site is not showing up on Google, link earning, local SEO, and ranking guarantees.
 - [Contact](https://abrahamseo.com/contact/): Email cabraham@gmail.com, book a 30 minute call, or hire on Upwork.
 - [Site map](https://abrahamseo.com/sitemap/): Every page on this site and the rest of the Chris Abraham fleet.
