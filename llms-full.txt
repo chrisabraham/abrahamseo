@@ -8,7 +8,7 @@ Contact: cabraham@gmail.com, https://calendly.com/chrisabraham/30 (book a 30 min
 
 - [Home](https://abrahamseo.com/): Traditional SEO help from Chris Abraham, doing SEO since 1998 — what Abraham SEO is, the problems it solves, and the Upwork record.
 - [SEO services](https://abrahamseo.com/services/): Technical SEO audits, indexing repair, on-page optimization, internal linking, link earning, local SEO, site migrations and 301 redirects, Core Web Vitals, SEO tune-ups, and monthly retainers, each framed as the question clients ask.
-- [SEO guides](https://abrahamseo.com/guides/): How a technical SEO audit runs from crawl to verdict, and how internal linking stitches a site together so the pages that matter win.
+- [SEO guides](https://abrahamseo.com/guides/): How a technical SEO audit runs from crawl to verdict, how internal linking stitches a site together so the pages that matter win, and why AI search runs on traditional SEO.
 - [SEO case studies](https://abrahamseo.com/case-studies/): The Atlas Foundation over sixteen months of Search Console data, and an anonymized indexing repair where 83 reported problems sorted into seven real ones.
 - [Blog](https://abrahamseo.com/blog/): Notes on traditional SEO—crawling, indexing, ranking, and the fundamentals that have run search since 1998.
 - [Family](https://abrahamseo.com/family/): Every service the family offers on one page—traditional SEO here, AI search visibility at gerris.ai, Google Business Profile services at gerrisgbp.com, reputation and technical consulting at gerriscorp.com, Git and repository repair at gerris.io, hiring and pricing at christopherabraham.com, and my weblog at chrisabraham.net.
@@ -148,6 +148,42 @@ If you liked this page, read this next: How I run a technical SEO audit—the cr
 
 Updated December 31, 2026
 
+AI search runs on traditional SEO
+
+Every AI answer you have ever read was built out of somebody’s crawled, indexed web pages. The answer engines did not build a new library; they read the old one at machine speed. Crawlability, clean HTML, internal linking, and consistent facts—the traditional SEO substrate—decide which businesses an AI answer can recommend at all. The AI layer on top of that substrate is real, and I sell it at gerris.ai. It stands on this.
+
+Where do AI answers actually come from?
+
+From retrieval. When a buyer asks ChatGPT, Perplexity, Gemini, or Google’s AI for a recommendation, the engine first fetches sources from its indexes and the live web, then a model writes the answer from what was fetched. Those indexes were built the way indexes have been built since the 1990s: crawlers following links, fetching pages, and storing what they could read. A page that was never crawled cannot be retrieved. A page that was crawled and dropped from the index is nearly as absent. The recommendation you are hoping for is downstream of the oldest transaction in search: a crawler knocked, the server answered, and the page was worth keeping.
+
+What does crawlability have to do with being recommended?
+
+Everything, because AI crawlers are still crawlers. GPTBot, ClaudeBot, PerplexityBot, and Google’s own fetchers obey robots.txt, hit firewall rules, and give up on servers that challenge or stall them, exactly the way Googlebot always has. A site that blocks the AI crawlers in a copied robots.txt template has removed itself from those engines’ sources as completely as a site that blocks Google removes itself from Google. The same goes for the quieter failures: pages orphaned from every internal link, money pages sitting behind a login or a script, a CDN rule that challenges every visitor who is not a browser. Crawlability was never a technicality. It is the door, and the answer is assembled from whoever is inside the room.
+
+Why does clean HTML matter more than it used to?
+
+Because the engines quote passages, and passages are cut out of HTML. Retrieval lifts self-contained chunks of text, roughly 130 to 170 words, and a chunk can only be lifted if it exists in the page the crawler fetched. Content that appears only after a click, a scroll, or a script finishing its work may be visible to every human visitor and absent from the fetched page. I have traced ranking losses to exactly this for twenty years—a template change that moved the words behind an interaction the crawler never performs—and AI retrieval has made the same failure more expensive, not less. The fix is the oldest one on my bench: the important text present in the HTML the server sends, in headings a reader can follow, in sentences that name their subject.
+
+What does internal linking do for an AI answer?
+
+Two jobs, both old. Discovery: crawlers find pages by following links, and a page nothing links to is a page the index may never hear about. Emphasis: the pages a site links to most, from its strongest pages, are the pages the site itself believes in, and engines read that belief. When an answer engine fans a buyer’s question out into sub-questions and retrieves for each one, the pages it finds are the pages the link graph surfaces. A money page buried four clicks deep, linked from nothing but a sitemap, competes against a competitor’s page that sits one click from their homepage with the whole site pointing at it. I wrote the method up in the internal linking guide: stitch the site together so the pages that matter win. AI search did not change that sentence. It raised the stakes on it.
+
+Aren’t links dead, now that AI writes the answer?
+
+No. Links changed jobs. In classic search a link was mostly a vote for a page’s rank. In AI search, links and mentions on other sites are the corroboration the answer is built from: the large majority of citations in live AI answers point at third-party pages, not at the recommended business’s own site. That is link earning wearing its original clothes. A trade publication that covers your work, a directory that lists your facts correctly, a customer community that discusses you by name—those are the sources the engine retrieves when it checks whether you are real. Bought links and link farms were always a way to fake that record, and they fake it worse now, because the engine reads the text around the mention, not just the anchor.
+
+What is the one genuinely new layer?
+
+Two disciplines, both extensions of old ones. The first is entity consistency: the engines merge your website, your profiles, and your listings into one record, and the facts that survive are the ones the sources agree on. Structured data with stable identifiers and sameAs links is how you take part in that merge—and schema markup has been traditional SEO work for a decade. The second is passage shape: headings in the form of the buyer’s question, the direct answer first, the business named instead of pronouned. That is not a new trick either. It is clear writing, the kind that got quoted in the link era, now graded by a machine reader. What is actually new is the measurement: you can ask the engines what they say about you, monthly, and keep the receipts. The new layer is thin. The substrate is the work.
+
+So what should a business fix first?
+
+The substrate, in the order it fails. Get crawled: robots, firewalls, and server responses that admit the fetchers. Get indexed: the pages that make money present in the index, with canonicals that agree with each other. Get read: the important text in the served HTML, in extractable passages. Get linked: internally, so the money pages carry the site’s weight, and externally, so the record is corroborated by sources you do not control. That sequence is the technical audit and the repair work on my services page, and it is what I sell here. When the substrate is sound, the AI-specific layer—query fan-out coverage, citation-set work, Share of Model tracking—is the Gerris AI practice at gerris.ai, and its GEO services page and guide to how AI search decides describe it in full. Traditional SEO first, because there is nothing for the AI layer to stand on until the old work is done.
+
+If your site cannot be crawled, indexed, and read, no AI strategy will save it. Start with the services page or contact me with your site’s address.
+
+If you liked this page, read this next: How I run a technical SEO audit—the full method, from first crawl to final verdict.
+
 ## Case studies, in full
 
 Case study: Atlas Foundation, sixteen months in Search Console
@@ -271,3 +307,4 @@ The weblog: chrisabraham.net (https://chrisabraham.net/) is my weblog—essays, 
 No walls: every door above opens into the same shop, and every engagement starts the same way—with a diagnosis in writing. If you landed here for the traditional work, the services page is this site's own door, and contact reaches me directly.
 
 Updated December 31, 2026
+

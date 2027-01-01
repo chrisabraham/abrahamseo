@@ -8,7 +8,7 @@ Contact: cabraham@gmail.com, https://calendly.com/chrisabraham/30 (book a 30 min
 
 - [Home](https://abrahamseo.com/): Traditional SEO help from Chris Abraham, doing SEO since 1998 — what Abraham SEO is, the problems it solves, and the Upwork record.
 - [SEO services](https://abrahamseo.com/services/): Technical SEO audits, indexing repair, on-page optimization, internal linking, link earning, local SEO, site migrations and 301 redirects, Core Web Vitals, SEO tune-ups, and monthly retainers, each framed as the question clients ask.
-- [SEO guides](https://abrahamseo.com/guides/): How a technical SEO audit runs from crawl to verdict, and how internal linking stitches a site together so the pages that matter win.
+- [SEO guides](https://abrahamseo.com/guides/): How a technical SEO audit runs from crawl to verdict, how internal linking stitches a site together so the pages that matter win, and why AI search runs on traditional SEO.
 - [SEO case studies](https://abrahamseo.com/case-studies/): The Atlas Foundation over sixteen months of Search Console data, and an anonymized indexing repair where 83 reported problems sorted into seven real ones.
 - [Blog](https://abrahamseo.com/blog/): Notes on traditional SEO—crawling, indexing, ranking, and the fundamentals that have run search since 1998.
 - [Family](https://abrahamseo.com/family/): Every service the family offers on one page—traditional SEO here, AI search visibility at gerris.ai, Google Business Profile services at gerrisgbp.com, reputation and technical consulting at gerriscorp.com, Git and repository repair at gerris.io, hiring and pricing at christopherabraham.com, and my weblog at chrisabraham.net.
@@ -16,3 +16,4 @@ Contact: cabraham@gmail.com, https://calendly.com/chrisabraham/30 (book a 30 min
 - [SEO questions](https://abrahamseo.com/faq/): What an SEO consultant costs, how long SEO takes, what a technical audit includes, why a site is not showing up on Google, link earning, local SEO, and ranking guarantees.
 - [Contact](https://abrahamseo.com/contact/): Email cabraham@gmail.com, book a 30 minute call, or hire on Upwork.
 - [Site map](https://abrahamseo.com/sitemap/): Every page on this site and the rest of the Chris Abraham fleet.
+
