@@ -11,7 +11,7 @@ Contact: cabraham@gmail.com, https://calendly.com/chrisabraham/30 (book a 30 min
 - [SEO guides](https://abrahamseo.com/guides/): How a technical SEO audit runs from crawl to verdict, and how internal linking stitches a site together so the pages that matter win.
 - [SEO case studies](https://abrahamseo.com/case-studies/): The Atlas Foundation over sixteen months of Search Console data, and an anonymized indexing repair where 83 reported problems sorted into seven real ones.
 - [Blog](https://abrahamseo.com/blog/): Notes on traditional SEO—crawling, indexing, ranking, and the fundamentals that have run search since 1998.
-- [Beyond SEO](https://abrahamseo.com/beyond-seo/): The rest of the Gerris team—AI search visibility at gerris.ai, Google Business Profile help at gerrisgbp.com, reputation and technical consulting at gerriscorp.com, Git-site repair at gerris.io, and the rest of the fleet.
+- [Family](https://abrahamseo.com/family/): Every service the family offers on one page—traditional SEO here, AI search visibility at gerris.ai, Google Business Profile services at gerrisgbp.com, reputation and technical consulting at gerriscorp.com, Git and repository repair at gerris.io, hiring and pricing at christopherabraham.com, and my weblog at chrisabraham.net.
 - [About Chris Abraham](https://abrahamseo.com/about/): The record: websites since 1994, SEO since 1998, New Media Strategies, Edelman, Abraham Harrison, Reputation.com, Gerris Corp.
 - [SEO questions](https://abrahamseo.com/faq/): What an SEO consultant costs, how long SEO takes, what a technical audit includes, why a site is not showing up on Google, link earning, local SEO, and ranking guarantees.
 - [Contact](https://abrahamseo.com/contact/): Email cabraham@gmail.com, book a 30 minute call, or hire on Upwork.
@@ -246,39 +246,27 @@ This site is the practice: traditional SEO services, guides that show the method
 
 Published December 31, 2026
 
-## Beyond SEO, in full
+## Family, in full
 
-Beyond SEO: the rest of the Gerris team
+Family
 
-This site is the traditional SEO practice, on purpose—crawl, index, rank, nothing else. But Abraham SEO is one door in a bigger shop. The Gerris team does the neighboring work too, and nothing here is walled off: if your problem is one of the ones below, this page routes you straight to where it lives.
+This site is the traditional SEO practice, on purpose—crawl, index, rank, nothing else. But Abraham SEO is one member of a working family, and the family does the neighboring work too. Nothing here is walled off: every service the family offers is on this page, each with the door it lives behind.
 
-AI search visibility: AEO and GEO
+Every service the family offers
 
-When ChatGPT, Perplexity, Google AI Overviews, and Gemini describe your business wrongly—or leave you out of the answer entirely—that is the Gerris AI practice. It starts with an AI Visibility Audit ($750 flat): what the answer engines say about you across the questions your buyers actually ask, where a competitor is named instead, and every fix in priority order. The Claim Sprint ($1,500 flat) builds the layer the audit identifies, and AI Presence ($500 a month) re-measures the answers monthly, in writing. It all sits on the same foundation as this site: technical SEO practiced since 1998, including the indexing repair that decides whether your pages can be cited at all. That work lives at gerris.ai (https://gerris.ai/).
+Traditional SEO—this site: technical audits, indexing repair, on-page optimization, internal linking, link earning, site migrations, and SEO tune-ups—the classic discipline, practiced since 1998. Start at the services page (https://abrahamseo.com/services/).
 
-Google Business Profile help
+AI search visibility: AEO and GEO: when ChatGPT, Perplexity, Google AI Overviews, and Gemini describe your business wrongly—or leave you out of the answer entirely—that is the Gerris AI practice: an AI Visibility Audit ($750 flat) reporting what the answer engines say about you, a Claim Sprint ($1,500 flat) that builds the layer the audit identifies, and AI Presence ($500 a month) re-measuring the answers monthly, in writing. That work lives at gerris.ai (https://gerris.ai/).
 
-Profile suspended, reinstatement denied, verification stuck in a loop—the team's specialists handle Google Business Profile suspensions, reinstatements, and verification, and the Maps presence work that hangs off the profile. That practice lives at gerrisgbp.com (https://gerrisgbp.com/).
+Google Business Profile services: profile suspended, reinstatement denied, verification stuck in a loop—the team's specialists handle suspensions, reinstatements, and verification, and the Maps presence work that hangs off the profile. That practice lives at gerrisgbp.com (https://gerrisgbp.com/).
 
-When the trouble spans the whole web presence
+Reputation and the whole web presence: Gerris Corp is the general consultancy—online reputation and perception management, fractional technical leadership when nobody owns the website, developer direction (specs with acceptance criteria, and checking what ships), project rescues when a freelancer vanishes or an agency hands over a zip file, and small, safe AI tools built for a team's actual work. When the problem is bigger than search, start at gerriscorp.com (https://gerriscorp.com/).
 
-Gerris Corp is the general consultancy: online reputation and perception management, fractional technical leadership when nobody owns the website, developer direction—specs with acceptance criteria, and checking what ships—project rescues when a freelancer vanishes or an agency hands over a zip file, and small, safe AI tools built for a team's actual work. When the problem is bigger than search, start at gerriscorp.com (https://gerriscorp.com/).
+Git and repository site repair: if your site is built on GitHub Pages, Hugo, Jekyll, Eleventy, or Astro, the Gerris.io practice repairs the site you have—speed, structure, indexing, the works. It does not take WordPress or page-builder sites, and it does not sell redesigns. That door is gerris.io (https://gerris.io/).
 
-Websites that live in a Git repository
+Hire the consultant: the full-service consulting site—every service, the published pricing, and the hire-me page—lives at christopherabraham.com (https://christopherabraham.com/). If you are not sure which door fits, that is the front door; the diagnosis sorts it out.
 
-If your site is built on GitHub Pages, Hugo, Jekyll, Eleventy, or Astro, the Gerris.io practice repairs the site you have: speed, structure, indexing, the works. It does not take WordPress or page-builder sites, and it does not sell redesigns. That door is gerris.io (https://gerris.io/).
-
-Hiring the consultant
-
-The full-service consulting site—every service, the published pricing, and the hire-me page—lives at christopherabraham.com (https://christopherabraham.com/). If you are not sure which door fits, that is the front door; the diagnosis sorts it out.
-
-The rest of the fleet
-
-chrisabraham.net (https://chrisabraham.net/)—my weblog: essays, notes, and the running record since the blogging era began.
-
-thechrisabrahamshow.com (https://thechrisabrahamshow.com/)—The Chris Abraham Show: the podcast and the long-form essays that go with it.
-
-objectivedailynews.com (https://objectivedailynews.com/)—Objective Daily News: the news operation, editions and special reports.
+The weblog: chrisabraham.net (https://chrisabraham.net/) is my weblog—essays, notes, and the running record since the blogging era began.
 
 No walls: every door above opens into the same shop, and every engagement starts the same way—with a diagnosis in writing. If you landed here for the traditional work, the services page is this site's own door, and contact reaches me directly.
 
