@@ -1,0 +1,48 @@
+# Abraham SEO
+
+> Abraham SEO is the SEO-only practice of Chris Abraham, an independent SEO consultant in Arlington, Virginia: technical SEO audits, indexing repair, site migrations, schema, site speed, and SEO tune-ups. Building websites since 1994 and doing SEO since 1998. AI search visibility (AEO/GEO) is a separate practice at https://gerris.ai/.
+
+Contact: cabraham@gmail.com, https://calendly.com/chrisabraham/30 (book a 30 minute call), or https://www.upwork.com/freelancers/chrisjabraham. Full-service consulting site: https://christopherabraham.com/.
+
+## Pages
+
+- [Home](https://abrahamseo.com/): SEO help from Chris Abraham, doing SEO since 1998 — what Abraham SEO is, the problems it solves, and the Upwork record.
+- [SEO services](https://abrahamseo.com/services/): Technical SEO audits, indexing repair, site migrations and 301 redirects, Core Web Vitals, SEO tune-ups, and monthly retainers, each framed as the question clients ask.
+- [About Chris Abraham](https://abrahamseo.com/about/): The record: websites since 1994, SEO since 1998, New Media Strategies, Edelman, Abraham Harrison, Reputation.com, Gerris Corp.
+- [SEO questions](https://abrahamseo.com/faq/): What an SEO consultant costs, how long SEO takes, what a technical audit includes, why a site is not showing up on Google, and ranking guarantees.
+- [Contact](https://abrahamseo.com/contact/): Email cabraham@gmail.com, book a 30 minute call, or hire on Upwork.
+- [Site map](https://abrahamseo.com/sitemap/): Every page on this site and the rest of the Chris Abraham fleet.
+
+## SEO services, in full
+
+Every engagement starts with a scoped, paid diagnostic. Technical SEO audit: a full crawl, Search Console and analytics review, a named cause for a traffic drop, evidence, and a ranked fix list. Indexing repair: pages stuck at crawled or discovered but not indexed, soft 404s, canonical conflicts, misleading sitemaps, orphaned pages. Site migrations and 301 redirects: full URL inventory, one-to-one redirect map, launch-day checks, recovery. Core Web Vitals and site speed: field-data diagnosis and verified fixes. SEO tune-up: titles and meta descriptions in buyer language, internal linking, sitemap and robots correction, the schema a business actually needs, quoted in writing as a fixed scope. Monthly SEO retainer: monitoring, hands-on fixes, developer QA, and a plain-English monthly report. Pricing is quoted in writing per engagement; current pricing and booking live at https://christopherabraham.com/hire-me/.
+
+## About, in full
+
+Christopher James Abraham is an independent SEO consultant in Arlington, Virginia 22204. He built his first websites in 1994 and began SEO in 1998 in the directory era. He was employee number 13 at New Media Strategies (2002–2006), where he helped develop online reputation management, then a senior account supervisor at Edelman in Washington. In 2007 he co-founded Abraham Harrison, a virtual digital marketing firm that Google featured in a case study. He later led special projects at Reputation.com. His independent practice runs through Gerris Corp. On Upwork he is Top Rated with 100% Job Success, $200K+ earned, 132 jobs, and 4,155 hours as of November 2026. He holds a BA in American Literature from The George Washington University and has guest-lectured at Georgetown University's School of Continuing Studies.
+
+## SEO questions, in full
+
+How much does an SEO consultant cost?
+It depends on the size of your site and the depth of the problem. Consultants charge by the project, by the day, or on a monthly retainer, and senior consultants charge more than agencies' junior staff because you are buying the diagnosis, not hours. I quote every engagement in writing before work starts, and every engagement begins with a scoped, paid diagnostic. Current pricing is on my hire me page at christopherabraham.com/hire-me/.
+
+How long does SEO take to work?
+Technical fixes can show results in days to weeks once Google recrawls the pages—an indexing repair or a redirect fix often moves within one crawl cycle. Content and authority work takes months. Anyone who promises you a date for a ranking is selling you something. What I can promise is a date for the diagnosis and the fix, and verification crawls that show whether it held.
+
+What is a technical SEO audit?
+A technical SEO audit is a full examination of how search engines crawl, render, and index your site: crawlability, index coverage, canonicals, redirects, site speed, structured data, and internal linking. Mine ends with a cause for the problem you came in with, the evidence behind it, and a ranked list of fixes your developers can act on, plus a plain-English summary.
+
+Why is my website not showing up on Google?
+The usual causes are mechanical: pages excluded by a noindex tag or a robots file rule, canonical tags pointing at other pages, content that only renders with JavaScript Googlebot never runs, a sitemap that lists the wrong URLs, or a migration that dropped the old addresses without redirects. Search Console's Page indexing report names the bucket each page sits in; the audit finds the template or setting behind the bucket.
+
+Do you guarantee number one rankings?
+No, and you should not hire anyone who does. Google does not sell or promise positions, and no consultant controls the algorithm. What I guarantee is the work itself: a real diagnosis, fixes implemented or specified properly, and verification that the changes did what they were supposed to do.
+
+What is the difference between SEO and AI search optimization?
+SEO gets your pages crawled, indexed, and ranked in search results. AI search optimization—AEO and GEO—gets your business described and cited correctly when someone asks ChatGPT, Perplexity, Gemini, or Google AI Overviews a question. The second is built on the first: answer engines quote pages that search engines can read. My AI search practice is at gerris.ai; this site is the SEO practice underneath it.
+
+Do you work with small businesses?
+Yes. Most of my independent work is with small and mid-sized businesses, professional practices, and publishers—sites from a dozen pages to a few hundred thousand. The diagnostic-first model exists for them: a scoped audit or tune-up with a written quote, instead of an open-ended retainer pitched before anyone has looked at the site.
+
+How do we start working together?
+Send me your site's address and a sentence about what's wrong, by email at cabraham@gmail.com or through the booking link on the contact page. I read every message myself. If the problem is in my lane, I will propose a scoped diagnostic with a written quote; if it isn't, I will tell you who it belongs with.
