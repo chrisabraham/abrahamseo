@@ -12,6 +12,7 @@
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
 <link rel="alternate" type="text/plain" title="llms.txt" href="/llms.txt">
 <link rel="sitemap" type="application/xml" href="/sitemap.xml">
 <meta name="theme-color" content="#ffffff">
@@ -223,10 +224,10 @@
    #00ff00, blue #0000ff) plus black #000000 on white. No shades, no
    tints, no derivatives. The site title is CSS text, not an image:
    abraham in black, S red, E green, O blue. */
-:root { --ink: #000000; --link: #0000ee; --visited: #ff0000; --red: #ff0000; --green: #00ff00; --blue: #0000ff; --bg: #ffffff; --gray: #767676; --muted: #595959; --tint: #f5f5f5; }
+:root { --ink: #000000; --link: #0000ee; --visited: #ff0000; --red: #ff0000; --green: #00ff00; --blue: #0000ff; --bg: #ffffff; --gray: #767676; --muted: #595959; --tint: #f5f5f5; --frame: #e8e8e8; }
 html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
-body { margin: 0; color: var(--ink); background: var(--bg); font: 18px/1.65 Verdana, "Lucida Grande", Lucida, "DejaVu Sans", Helvetica, Arial, sans-serif; }
-.wrap { max-width: 46rem; margin: 0 auto; padding: 0 1rem; }
+body { margin: 0; color: var(--ink); background: var(--frame); font: 18px/1.65 Verdana, "Lucida Grande", Lucida, "DejaVu Sans", Helvetica, Arial, sans-serif; }
+.wrap { max-width: 46rem; margin: 0 auto; padding: 0 1rem; background: var(--bg); min-height: 100vh; }
 a { color: var(--link); text-decoration: underline; text-underline-offset: .15em; overflow-wrap: anywhere; }
 a:visited { color: var(--visited); }
 a:hover { text-decoration-thickness: 2px; }

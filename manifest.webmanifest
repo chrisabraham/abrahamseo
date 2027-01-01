@@ -1,0 +1,10 @@
+{
+  "name": "Abraham SEO",
+  "short_name": "Abraham SEO",
+  "description": "Traditional SEO by Chris Abraham, SEO consultant in Arlington, Virginia—since 1998.",
+  "start_url": "./",
+  "display": "browser",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [{ "src": "logo.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }]
+}
