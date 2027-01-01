@@ -8,6 +8,10 @@ Contact: cabraham@gmail.com, https://calendly.com/chrisabraham/30 (book a 30 min
 
 - [Home](https://abrahamseo.com/): Traditional SEO help from Chris Abraham, doing SEO since 1998 — what Abraham SEO is, the problems it solves, and the Upwork record.
 - [SEO services](https://abrahamseo.com/services/): Technical SEO audits, indexing repair, on-page optimization, internal linking, link earning, local SEO, site migrations and 301 redirects, Core Web Vitals, SEO tune-ups, and monthly retainers, each framed as the question clients ask.
+- [SEO guides](https://abrahamseo.com/guides/): How a technical SEO audit runs from crawl to verdict, and how internal linking stitches a site together so the pages that matter win.
+- [SEO case studies](https://abrahamseo.com/case-studies/): The Atlas Foundation over sixteen months of Search Console data, and an anonymized indexing repair where 83 reported problems sorted into seven real ones.
+- [Blog](https://abrahamseo.com/blog/): Notes on traditional SEO—crawling, indexing, ranking, and the fundamentals that have run search since 1998.
+- [Beyond SEO](https://abrahamseo.com/beyond-seo/): The rest of the Gerris team—AI search visibility at gerris.ai, Google Business Profile help at gerrisgbp.com, reputation and technical consulting at gerriscorp.com, Git-site repair at gerris.io, and the rest of the fleet.
 - [About Chris Abraham](https://abrahamseo.com/about/): The record: websites since 1994, SEO since 1998, New Media Strategies, Edelman, Abraham Harrison, Reputation.com, Gerris Corp.
 - [SEO questions](https://abrahamseo.com/faq/): What an SEO consultant costs, how long SEO takes, what a technical audit includes, why a site is not showing up on Google, link earning, local SEO, and ranking guarantees.
 - [Contact](https://abrahamseo.com/contact/): Email cabraham@gmail.com, book a 30 minute call, or hire on Upwork.
@@ -49,3 +53,233 @@ Yes. Most of my independent work is with small and mid-sized businesses, profess
 
 How do we start working together?
 Send me your site's address and a sentence about what's wrong, by email at cabraham@gmail.com or through the booking link on the contact page. I read every message myself. If the problem is in my lane, I will propose a scoped diagnostic with a written quote; if it isn't, I will tell you who it belongs with.
+
+## Guides, in full
+
+How I run a technical SEO audit, from first crawl to final verdict
+
+A technical SEO audit answers one question: can search engines reach, read, and keep every page that matters on your site—and if not, exactly what is stopping them? Mine runs in a fixed order: reachability, crawl, indexation, rendering, speed, then a verdict with ranked fixes. What follows is the whole method, in the order I run it.
+
+What is a technical SEO audit?
+
+It is an examination of the machinery of a website: how it is served, crawled, rendered, and indexed. Not content strategy, not link building—the plumbing. If the plumbing leaks, everything poured in afterward, content and links and ads, leaks with it. An audit that ends in a spreadsheet of four hundred warnings has failed. An audit ends in a cause, the evidence behind it, and a short list of fixes in priority order.
+
+What do you check before you crawl anything?
+
+Whether the site answers the door. Does the server return the site at all, on www and non-www, on http and https? Does robots.txt block something it shouldn't—a disallowed script folder, or a leftover "Disallow: /" from development, will end an audit in one line. Is a CDN or firewall quietly challenging Googlebot? Is Search Console verified, and what does its front page say? Ten minutes of this saves ten hours of crawling a site the crawler cannot enter. I also pull the raw material the crawl will be judged against: the XML sitemap, the list of URLs Search Console knows, and the client's own list of pages that make money. Three lists that should agree, and almost never do.
+
+How do you crawl a site for an audit?
+
+With a desktop crawler—Screaming Frog is my bench tool—configured the way Googlebot behaves: no cookies, no form fills, following redirects, respecting robots.txt in one pass and ignoring it in a second pass to see what the block is hiding. I crawl the site from the homepage, then crawl the sitemap URLs as a list, then crawl the Search Console export as a list. Three crawls, three different answers to the question of what pages exist. The disagreements between them are the audit: pages in the sitemap that no internal link reaches, pages Google knows that the site has forgotten, pages the site links to that return errors.
+
+What do you look for in the crawl?
+
+Status codes first. Pages returning 200 that should redirect, redirects chained three and four deep, redirect loops, 404s that internal links still point to, server errors under load. Then canonicals: pages declaring some other page the original, templates canonicalizing whole sections to the homepage by mistake. Then the metadata sweep—missing, duplicated, or templated titles and descriptions across hundreds of pages at once, which is a template bug, not a writing problem. Then depth: how many clicks from the homepage to each money page. Anything important sitting four clicks deep is a page the site itself does not believe in. Every finding gets counted, not sampled: "312 product pages" is evidence; "some pages" is weather.
+
+How do you check what Google has actually indexed?
+
+The crawl shows what the site serves; Search Console shows what Google kept. The Page indexing report sorts every known URL into buckets, and the audit's job is to find the template, setting, or decision behind each bucket. "Crawled—currently not indexed" in bulk usually means Google read the pages and judged them not worth keeping: thin, duplicated, or orphaned. "Discovered—currently not indexed" means Google knows the URLs and has not bothered, a crawl-priority verdict. Excluded by noindex, blocked by robots.txt, alternate page with proper canonical—each bucket is either a deliberate decision working as intended or an accident with a body count. The number I report first is the simplest one: of the pages that make money, how many are indexed? Everything else is footnotes to that.
+
+What about JavaScript and rendering?
+
+Google renders pages, but rendering is the expensive second wave, and content that appears only after a scroll, a click, or a timer may never be seen at all. I compare the raw HTML the server sends against the rendered page in the browser. Where they differ is where content goes to die: specs, FAQs, and reviews mounted only when a visitor scrolls to them; article text injected after load; navigation built by script with no real links in it. I have traced more than one traffic collapse to exactly this—a template change that moved the content behind an interaction Googlebot never performs. The check takes minutes and settles arguments that opinions cannot.
+
+How do you check site speed in an audit?
+
+In the field data, not the lab. Lab scores are a simulation on a throttled phone in a data center; Google's rankings use what real visitors experienced, recorded in the Chrome User Experience Report and summarized in Search Console's Core Web Vitals report. I read the field numbers by template—homepage, product, article—because speed problems are template problems, and one heavy script in a shared header slows ten thousand pages at once. Then, and only then, lab tools earn their keep: finding which script, font, or image is doing the damage.
+
+What does the deliverable look like?
+
+Verdict first. Page one says what is wrong, what it is costing, and what to do first, in plain English an owner can read. Behind it: the evidence, finding by finding, each with the affected URLs, the count, and the fix written the way a developer needs it. Every fix is ranked by one test—how much indexation or ranking it buys per hour of work. Redirect chains on money pages outrank a missing meta description on the blog, every time. The audit also says what is not broken, in writing, so nobody pays to fix it later.
+
+How long does an audit take, and what happens after?
+
+For most sites, days of work, not months. The crawl runs overnight, and the analysis is reading, not waiting. What happens after is the part most audits skip: the fixes ship, and then I crawl again. A fix that is not verified in a second crawl and in Search Console is a rumor. The verification crawl and the index report, thirty days on, either show the buckets draining or they don't—and if they don't, that is the next audit's first page.
+
+If your site has a problem you can describe in one sentence, it can be audited. Start with the services page or contact me with your site's address.
+
+If you liked this page, read this next: Internal linking—how to stitch a site together so the pages that matter win.
+
+Updated December 31, 2026
+
+Internal linking: stitch your site together so the pages that matter win
+
+Internal links are the links between your own pages, and they do three jobs at once: they show Google the path to every page, they pass authority from your strong pages to your important ones, and their anchor text tells Google what each page is about. Most sites point their links at whatever the template happens to touch. This guide is how to point them on purpose.
+
+What is internal linking?
+
+Internal linking is linking from one page of your site to another page of the same site, in the navigation, in the body copy, in the footers and hubs. The links in body copy carry the most weight, because they come with context: a sentence around them that says why the reader, and the crawler, should cross. External links are votes from strangers. Internal links are how you organize your own house, and Google reads both.
+
+Why do internal links matter so much?
+
+Three jobs. Discovery: Googlebot follows links, so a page no internal link reaches is a page Google may never find, or finds and discounts—orphaned pages are the first residents of "Crawled—currently not indexed." Authority: links pass weight, and your homepage and most-linked pages are rich; internal links are how that wealth reaches a service page launched last month. Meaning: anchor text is a label, and a page linked as "technical SEO audit" from ten relevant pages has told Google its subject in the site's own words. No other signal is this fully in your control. You cannot make strangers link to you, but your own links are yours to fix this afternoon.
+
+Which pages should get the most internal links?
+
+The pages that make money. The test I use: if you would buy ads pointing at the page, the page should be rich in internal links. Service pages, product pages, the one guide that brings in leads. Most sites invert this. The blog gets linked from every sidebar, the homepage absorbs the rest, and the page that pays the rent sits three clicks deep with two links, both from the sitemap. Start the fix by listing your money pages—usually fewer than twenty—and counting their internal links in a crawl. The gap between that count and the blog's count is the whole problem, printed.
+
+How do you find orphan pages?
+
+An orphan is a page with zero internal links pointing to it. Find them by disagreement: crawl the site from the homepage and collect every URL the crawl reaches, then list the URLs in your XML sitemap and the URLs Search Console knows. Any URL on the second lists that the crawl never reached is an orphan or near it. Desktop crawlers will run this comparison for you when you feed them the lists. Some orphans are fine—thank-you pages, campaign pages you deliberately keep quiet. Orphans that were supposed to rank are the finding: somebody published them, announced them to the sitemap, and never linked them from anywhere a crawler walks.
+
+What anchor text should you use?
+
+The words your buyers use for the thing, written the way a person would write the sentence anyway. If the target page is your audit service, link it as "technical SEO audit" from a sentence about audits. Vary it the way honest writing varies—"the audit," "a full technical audit," the service name—because fifty identical anchors are a fingerprint of manipulation, not emphasis. Never "click here": it spends a link and says nothing. And link from relevant pages. An anchor about audits belongs in an article about indexing, not in a recipe. Relevance is what makes the label believable.
+
+How many internal links does a page need?
+
+There is no magic number, and anyone quoting one is guessing. The working rules: every page that matters should be reachable within a few clicks of the homepage; every important page should carry links from several relevant pages, not one; and a page with hundreds of outbound internal links—mega-menus, footer dumps—spreads its weight so thin it helps nobody. I would rather see a money page with eight strong, relevant, in-content links than eighty template links. Quality here is not a slogan. It is arithmetic about where the weight lands.
+
+What are the common internal linking mistakes?
+
+The same five, on most sites I crawl. One: the template does the linking and nobody chose anything—sidebars and related-posts widgets deciding your link structure by recency. Two: everything links to the homepage, the one page that needs help least. Three: the blog is an island, posts linking out to the world and never across to the services they were written to support. Four: links point at redirected URLs, taxing every visit with a hop and leaking weight at each one; link to the final address. Five: the important links live only in images or script-built menus the crawler reads badly, while the plain HTML links point at the privacy policy. None of these needs a redesign. All of them are fixable in the pages themselves.
+
+How do you fix internal linking, step by step?
+
+One: crawl the site and export every page with its in-link count. Two: mark the money pages. Three: for each money page, find your strongest relevant pages—highest traffic, most external links, closest subject—and add a natural in-content link with buyer-language anchor text. Four: reconnect every orphan that was meant to rank, from the most relevant hub page you have. Five: build or fix hub pages where a subject deserves one, a guide that links down to each service and each service linking back up. Six: repoint links that aim at redirects to the final URLs. Seven: crawl again and compare counts. The whole job on a mid-sized site is days, and the second crawl is the receipt.
+
+How do you know it worked?
+
+Watch three things. The orphan count goes to zero and stays there. Search Console's Links report shows your money pages climbing the top internally linked pages—your own statement of your own priorities, which Google also reads. And over the following weeks, the target pages get crawled more often and start holding better positions for the words in their new anchors. Internal linking will not rescue a page Google refuses to index for quality reasons, and it is not a substitute for links from other sites. It is the one ranking input you wholly own. Most sites leave it to the template. That is the opportunity.
+
+Internal linking is one of the fixes inside every audit and tune-up I run. If your link counts are a mystery, send me the site and I will crawl it.
+
+If you liked this page, read this next: How I run a technical SEO audit—the crawl this guide's counts come from.
+
+Updated December 31, 2026
+
+## Case studies, in full
+
+Case study: Atlas Foundation, sixteen months in Search Console
+
+The Atlas Foundation is a client in Texas whose website I have worked on steadily. This is the exhibit I show when somebody asks what traditional SEO buys over time: not a spike, a climb. The numbers below are Google Search Console's own, for the United States, over sixteen months.
+
+The numbers
+
+US clicks, sixteen months3,645
+
+Average position, early in the windowHigh 30s to low 40s
+
+Average position, recentRoughly 10–14
+
+A note on honesty: I am citing total clicks and average position, not a growth percentage. Position is the number I manage to; clicks follow it down the page or up. An average position is also an average across every query the site appeared for, which makes it the conservative way to show this—no cherry-picked keyword, no best month.
+
+What the work was
+
+The unglamorous stack, done in order and kept up. Crawl and indexing hygiene, so Google could reach and keep the whole site. Titles and headings rewritten in the words people actually type. Internal links repointed at the pages that matter instead of whatever the template happened to touch. And the patience to let a foundation's site accumulate authority instead of chasing a new tactic every quarter. No redesign. No rebrand. The same site, made legible to a crawler and worth ranking.
+
+What the numbers mean
+
+An average position in the high 30s is page four: present, and invisible. Roughly 10–14 is the bottom of page one and the top of page two, where clicks actually happen. The 3,645 US clicks across the window are what that climb is worth in traffic—people finding a foundation's work through ordinary searches, one query at a time. This is what traditional SEO compounds into when it is maintained: not a launch spike that decays, but a position that holds because the fundamentals underneath it are sound.
+
+The lesson
+
+Foundations, associations, and small institutions are told to buy visibility in bursts—a campaign, a relaunch, a new platform. Search does not work in bursts. It works in maintenance: keep the site crawlable, keep the index clean, keep the links pointed at what matters, and the rankings arrive like interest. Sixteen months of it is on this page.
+
+The Atlas Foundation's site is maintained on the same basis as every engagement here: a diagnostic first, then the work, then verification. If your institution's site is sitting on page four, contact me.
+
+If you liked this page, read this next: The 83 indexing "errors" that mostly weren't—the other case study.
+
+Updated December 31, 2026
+
+Case study: the 83 indexing "errors" that mostly weren't
+
+A national cleaning company came to me with a Search Console report that looked like a fire: 43 pages indexed, 83 not indexed. The client read that as 83 problems. It was seven problems, one casualty, and seventy-five pages of bookkeeping. This is the anonymized version—no name, because the lesson matters more than the logo.
+
+What the client saw
+
+Search Console's Page indexing report lists every URL Google knows about and sorts the unindexed ones into buckets with alarming names: errors, exclusions, alternates. The totals sit at the top in big type. Eighty-three unindexed against forty-three indexed reads like a site falling out of Google. Reports like this start panic projects—rebuilds, platform migrations, five-figure fixes for a problem that has not been diagnosed yet.
+
+What the audit found
+
+I crawled the whole site live the same day: every indexable page healthy, and every money page—the service pages the business lives on—indexed and ranking. Then I sorted the 83 by bucket. The great majority were the residue of a canonical consolidation done earlier: pages redirecting on purpose to their consolidated addresses, and alternate versions of pages carrying the proper canonical tag. That is not breakage. That is the consolidation working exactly as designed, counted by the report in the same column as real trouble. Bookkeeping, in other words—pages the site itself retired, still being counted by a report that never forgets a URL.
+
+The real problems
+
+Seven redirect errors: URLs whose redirects were genuinely broken, chains that dead-ended instead of landing on a live page. Those were real, and they got a repair list with the exact chains to fix. And one casualty: the company's About page had fallen out of the index entirely. Not blocked, not canonicalized away—dropped. I requested indexing for it in Search Console the same day and flagged it to watch until it held. Seven repairs and one re-index request. That was the whole fire.
+
+The lesson
+
+The Page indexing report counts buckets, not problems, and it never tells you which bucket is burning. Somebody has to read it who knows that a redirect can be a decision and an alternate page can be a design. Before you fund a rescue, get the sort done: what is broken, what is bookkeeping, and what is a casualty. On this site, the honest answer turned a five-alarm report into a short list of specified fixes.
+
+This kind of sort is the first hour of every indexing repair I run. If your Page indexing report is scaring you, send it to me before you send anyone a check.
+
+If you liked this page, read this next: Atlas Foundation, sixteen months in Search Console—the other case study.
+
+Updated December 31, 2026
+
+## Blog, in full
+
+Traditional SEO still runs the table
+
+Every few years, somebody publishes the obituary for search engine optimization. I have been reading them since before Google was the verb, and the cause of death is always the same: some new thing arrived, and now the old fundamentals supposedly do not matter. Meanwhile the fundamentals keep deciding who ranks. Here is why.
+
+What is traditional SEO, exactly?
+
+Crawl, index, rank. A search engine sends out a crawler to read pages, keeps what it reads in an index, and ranks the index when somebody asks a question. Traditional SEO is the discipline of being good at all three: pages a crawler can reach and read, pages worth keeping in the index, and pages that plainly answer the question better than the others. Titles in the words buyers use. Links from sites that matter. Speed measured on real phones. That is the whole religion, and it has not changed since 1998.
+
+Hasn't search changed beyond recognition?
+
+The furniture has. Directories died. Meta keywords died. Hand-submission died, and good riddance. Mobile arrived, then HTTPS, then page speed as a ranking input, then results pages crowded with maps, video, shopping, and answers. Every one of those changes rewarded the same sites: the ones a crawler could read end to end, with clear titles, honest links, and pages that answered the question in the searcher's own words. The changes were real. They were also all weather on the same house.
+
+Why do the obituaries keep being wrong?
+
+Because they confuse the results page with the machine under it. The results page is redecorated constantly; the machine is still a crawler with an index and a ranking problem. Anything that wants to be found first has to be crawled and kept. A page outside the index is not ranked lower—it does not exist. Every new surface that displays information is fed from the same crawl, which is why the shops that do the old work well keep showing up in the new places without chasing them.
+
+What has actually changed since 1998?
+
+The standards, mostly upward. Pages are expected to render properly, load fast on a real phone, and arrive over a secure connection. The crawler got pickier about what it keeps: it reads far more than it indexes, and it discards the thin, the duplicated, and the unreachable without ceremony. The tricks that used to sneak a bad page into the index—doorway pages, keyword stuffing, link farms—got priced out one update at a time. Read the direction of every change and it points the same way: toward pages a machine can read and a person would want. That is not a new religion. That is the old one, enforced.
+
+What does traditional SEO look like in practice, in 2027?
+
+Unfashionable things, done on purpose. A crawl every quarter, read by a human. Index coverage watched like a bank balance. Redirects mapped one to one when anything moves. Titles written in buyer language, not brand poetry. Internal links pointed at the pages that pay. Links earned from sites whose readers are your buyers. Field speed data checked by template. None of it demos well. All of it compounds. The sites I am called in to rescue are rarely missing something exotic; they are missing the basics, at scale, for years.
+
+Why does the boring work beat the clever work?
+
+Because it compounds and it does not expire. A one-to-one redirect map does not get un-invented by the next algorithm update. A clean index does not stop being clean because the fashion changed. Clever tactics have half-lives: each one works until the update that closes the gap it was gaming, and then the site that lived on it starts over from zero. The sites that sail through updates are the ones that were never standing in a gap. Twenty-five years of watching this, I have never seen an update punish a site for being crawlable, fast, plainly titled, and honestly linked. The boring work is the only work that has never been rolled back.
+
+So what should a business actually do?
+
+Keep the foundation boring and sound, and let the fashions spend their money elsewhere. If your pages are crawlable, indexed, fast, plainly titled, and linked like you mean it, you are ahead of most of the web, because most of the web is not. And when the next obituary runs—one will—check whether the machine changed or only the furniture did. It is always the furniture.
+
+This site is the practice: traditional SEO services, guides that show the method, and case studies with the numbers left in. If your site needs the fundamentals repaired, contact me.
+
+Published December 31, 2026
+
+## Beyond SEO, in full
+
+Beyond SEO: the rest of the Gerris team
+
+This site is the traditional SEO practice, on purpose—crawl, index, rank, nothing else. But Abraham SEO is one door in a bigger shop. The Gerris team does the neighboring work too, and nothing here is walled off: if your problem is one of the ones below, this page routes you straight to where it lives.
+
+AI search visibility: AEO and GEO
+
+When ChatGPT, Perplexity, Google AI Overviews, and Gemini describe your business wrongly—or leave you out of the answer entirely—that is the Gerris AI practice. It starts with an AI Visibility Audit ($750 flat): what the answer engines say about you across the questions your buyers actually ask, where a competitor is named instead, and every fix in priority order. The Claim Sprint ($1,500 flat) builds the layer the audit identifies, and AI Presence ($500 a month) re-measures the answers monthly, in writing. It all sits on the same foundation as this site: technical SEO practiced since 1998, including the indexing repair that decides whether your pages can be cited at all. That work lives at gerris.ai (https://gerris.ai/).
+
+Google Business Profile help
+
+Profile suspended, reinstatement denied, verification stuck in a loop—the team's specialists handle Google Business Profile suspensions, reinstatements, and verification, and the Maps presence work that hangs off the profile. That practice lives at gerrisgbp.com (https://gerrisgbp.com/).
+
+When the trouble spans the whole web presence
+
+Gerris Corp is the general consultancy: online reputation and perception management, fractional technical leadership when nobody owns the website, developer direction—specs with acceptance criteria, and checking what ships—project rescues when a freelancer vanishes or an agency hands over a zip file, and small, safe AI tools built for a team's actual work. When the problem is bigger than search, start at gerriscorp.com (https://gerriscorp.com/).
+
+Websites that live in a Git repository
+
+If your site is built on GitHub Pages, Hugo, Jekyll, Eleventy, or Astro, the Gerris.io practice repairs the site you have: speed, structure, indexing, the works. It does not take WordPress or page-builder sites, and it does not sell redesigns. That door is gerris.io (https://gerris.io/).
+
+Hiring the consultant
+
+The full-service consulting site—every service, the published pricing, and the hire-me page—lives at christopherabraham.com (https://christopherabraham.com/). If you are not sure which door fits, that is the front door; the diagnosis sorts it out.
+
+The rest of the fleet
+
+chrisabraham.net (https://chrisabraham.net/)—my weblog: essays, notes, and the running record since the blogging era began.
+
+thechrisabrahamshow.com (https://thechrisabrahamshow.com/)—The Chris Abraham Show: the podcast and the long-form essays that go with it.
+
+objectivedailynews.com (https://objectivedailynews.com/)—Objective Daily News: the news operation, editions and special reports.
+
+No walls: every door above opens into the same shop, and every engagement starts the same way—with a diagnosis in writing. If you landed here for the traditional work, the services page is this site's own door, and contact reaches me directly.
+
+Updated December 31, 2026
