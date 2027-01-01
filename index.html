@@ -223,7 +223,7 @@
    #00ff00, blue #0000ff) plus black #000000 on white. No shades, no
    tints, no derivatives. The site title is CSS text, not an image:
    abraham in black, S red, E green, O blue. */
-:root { --ink: #000000; --link: #0000ff; --visited: #ff0000; --red: #ff0000; --green: #00ff00; --blue: #0000ff; --bg: #ffffff; }
+:root { --ink: #000000; --link: #0000ff; --visited: #ff0000; --red: #ff0000; --green: #00ff00; --blue: #0000ff; --bg: #ffffff; --gray: #767676; --muted: #595959; --tint: #f5f5f5; }
 html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 body { margin: 0; color: var(--ink); background: var(--bg); font: 18px/1.65 Verdana, "Lucida Grande", Lucida, "DejaVu Sans", Helvetica, Arial, sans-serif; }
 .wrap { max-width: 46rem; margin: 0 auto; padding: 0 1rem; }
@@ -235,20 +235,18 @@ a:hover { text-decoration-thickness: 2px; }
 img { max-width: 100%; height: auto; }
 .skip { position: absolute; left: -999px; }
 .skip:focus { left: 1rem; top: .5rem; background: #ffffff; padding: .5rem; z-index: 1; }
-.top { display: flex; align-items: center; gap: .9rem; padding: 1.25rem 0 .9rem; }
-.top > a { flex: none; line-height: 0; }
-.top img { width: 64px; height: 64px; max-width: none; }
-.brand { font-size: 1.6rem; font-weight: bold; color: var(--ink); text-decoration: none; }
+.top { display: flex; align-items: center; gap: .65rem; padding: .8rem 0 .6rem; }
+.brand { font-size: 1.2rem; font-weight: bold; color: var(--ink); text-decoration: none; }
 .brand:visited { color: var(--ink); }
 .brand .s { color: var(--red); }
 .brand .e { color: var(--green); }
 .brand .o { color: var(--blue); }
 .brand:hover { text-decoration: underline; }
-.tag { margin: 0; color: var(--ink); font-size: .95rem; line-height: 1.4; }
+.tag { margin: 0; color: var(--muted); font-size: .95rem; line-height: 1.4; }
 nav { border-bottom: 4px solid var(--ink); }
 nav ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .3rem; }
 nav li { margin: 0; }
-nav a { display: block; padding: .4rem .7rem; border: 1px solid var(--ink); border-bottom: none; text-decoration: none; font-size: .9rem; white-space: nowrap; color: var(--ink); }
+nav a { display: block; padding: .4rem .7rem; border: 1px solid var(--gray); border-bottom: none; text-decoration: none; font-size: .9rem; white-space: nowrap; color: var(--ink); }
 nav a:visited { color: var(--ink); }
 nav a:hover { background: var(--green); text-decoration: underline; }
 nav a[aria-current] { background: var(--ink); color: #ffffff; font-weight: bold; }
@@ -261,9 +259,10 @@ h3 { font-size: 1.08rem; line-height: 1.35; margin: 1.5rem 0 .4rem; }
 p, ul, ol, dl, table { margin: 0 0 1rem; }
 li { margin-bottom: .4rem; }
 .lead { font-size: 1.1rem; }
-.updated { font-size: .9rem; margin-top: 2rem; }
+.updated { font-size: .9rem; margin-top: 2rem; color: var(--muted); }
 table { border-collapse: collapse; width: 100%; font-size: .95rem; }
-th, td { border: 1px solid var(--ink); padding: .4rem .55rem; text-align: left; vertical-align: top; }
+th, td { border: 1px solid var(--gray); padding: .4rem .55rem; text-align: left; vertical-align: top; }
+th { background: var(--tint); }
 td:first-child { font-weight: bold; }
 .button { display: inline-block; margin: 0 .5rem .6rem 0; padding: .6rem 1.1rem; border: 2px solid var(--ink); background: #ffffff; color: var(--ink); font-weight: bold; text-decoration: none; }
 .button:visited { color: var(--ink); }
@@ -271,13 +270,12 @@ td:first-child { font-weight: bold; }
 .cta .button:nth-of-type(1) { border-color: var(--red); }
 .cta .button:nth-of-type(2) { border-color: var(--green); }
 .cta .button:nth-of-type(3) { border-color: var(--blue); }
-.site-footer { border-top: 1px solid var(--ink); padding: 1rem 0 2.5rem; font-size: .9rem; }
+.site-footer { border-top: 1px solid var(--gray); padding: 1rem 0 2.5rem; font-size: .9rem; color: var(--muted); }
 .site-footer p { margin: 0 0 .4rem; text-wrap: balance; }
 .site-footer a { white-space: nowrap; }
 @media (max-width: 34rem) {
   body { font-size: 17px; }
-  .top img { width: 52px; height: 52px; }
-  .brand { font-size: 1.35rem; }
+  .brand { font-size: 1.1rem; }
   nav a { padding: .45rem .55rem; }
   h1 { font-size: 1.25rem; }
 }
@@ -287,7 +285,6 @@ td:first-child { font-weight: bold; }
 <a class="skip" href="#main">Skip to main content</a>
 <div class="wrap">
 <header class="top">
-  <a href="./"><img src="./logo-128.png" width="64" height="64" alt="Abraham SEO home" fetchpriority="high"></a>
   <div>
     <a class="brand" href="./">abraham<span class="s">S</span><span class="e">E</span><span class="o">O</span></a>
     <p class="tag">Traditional search engine optimization by Chris Abraham, SEO consultant in Arlington, Virginia — doing SEO since 1998.</p>
