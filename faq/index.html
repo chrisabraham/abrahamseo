@@ -297,12 +297,15 @@
 <style>
 /* abrahamseo.com: the chrisabraham.net weblog furniture — a 2003 template
    rebuilt for 2026. White banner, Verdana throughout, blue links that turn
-   purple once visited, the fleet orange (#c75000) for the brand. */
+   red once visited. The palette is the wordmark itself: the pure RGB
+   primaries at full value — red #ff0000, green #00ff00, blue #0000ff —
+   plus black #000000, on a white ground. No shades, no tints. */
 :root {
-  --page: #e9ecf2; --paper: #ffffff; --ink: #1b1b1b; --muted: #474d58;
-  --link: #1d3d8f; --visited: #6a2c8f; --banner: #ffffff;
-  --banner-ink: #1b1b1b; --orange: #c75000; --gerris-blue: #16729e;
-  --rule: #c9d0dc;
+  --page: #ffffff; --paper: #ffffff; --ink: #000000; --muted: #000000;
+  --link: #0000ff; --visited: #ff0000; --banner: #ffffff;
+  --banner-ink: #000000;
+  --red: #ff0000; --green: #00ff00; --blue: #0000ff;
+  --rule: #000000;
   --sans: Verdana, "DejaVu Sans", Geneva, Tahoma, sans-serif;
   color-scheme: light;
 }
@@ -310,10 +313,11 @@
 html { -webkit-text-size-adjust: 100%; }
 p, li, dd, blockquote { text-wrap: pretty; }
 h1, h2, h3, .tagline { text-wrap: balance; }
+::selection { background: var(--green); color: var(--ink); }
 body { margin: 0; background: var(--page); color: var(--ink); font-family: var(--sans); font-size: 17px; line-height: 1.65; }
 a { color: var(--link); text-decoration: underline; text-underline-offset: 2px; }
 a:visited { color: var(--visited); }
-a:hover, a:focus-visible { background: var(--link); color: var(--paper); text-decoration: none; }
+a:hover, a:focus-visible { background: var(--green); color: var(--ink); text-decoration: none; }
 .skip { position: absolute; left: -9999px; }
 .skip:focus { left: 8px; top: 8px; background: var(--paper); color: var(--ink); padding: 6px; z-index: 20; outline: 3px solid var(--link); outline-offset: 2px; }
 #wrap { max-width: 1000px; margin: 0 auto; background: var(--paper); border-left: 1px solid var(--rule); border-right: 1px solid var(--rule); min-height: 100vh; }
@@ -321,22 +325,30 @@ a:hover, a:focus-visible { background: var(--link); color: var(--paper); text-de
 .logo-link { display: inline-block; line-height: 0; }
 .logo-link:hover, .logo-link:focus-visible { background: none; }
 .wordmark { width: 430px; max-width: 100%; height: auto; }
-.tagline { margin: 8px 0 14px; color: var(--gerris-blue); font-family: var(--sans); font-size: 0.85rem; max-width: 44em; }
-.topnav { font-family: var(--sans); font-size: 0.75rem; padding: 6px 0 8px; border-top: 1px dotted var(--rule); display: flex; flex-wrap: wrap; align-items: flex-end; }
+.tagline { margin: 8px 0 14px; color: var(--blue); font-family: var(--sans); font-size: 0.85rem; max-width: 44em; }
+.topnav { font-family: var(--sans); font-size: 0.75rem; padding: 6px 0 8px; border-top: 1px dotted var(--red); display: flex; flex-wrap: wrap; align-items: flex-end; }
 .topnav a, .topnav a:visited { display: inline-block; padding: 4px 0; color: var(--link); margin-right: 14px; text-decoration: none; text-transform: lowercase; }
-.topnav a:hover, .topnav a:focus-visible { background: var(--link); color: var(--paper); text-decoration: underline; outline: 2px solid currentColor; outline-offset: 2px; }
+.topnav a:hover, .topnav a:focus-visible { background: var(--green); color: var(--ink); text-decoration: underline; outline: 2px solid currentColor; outline-offset: 2px; }
 .topnav a[aria-current="page"] { font-weight: bold; color: var(--ink); }
 #main { padding: 8px 28px 32px; min-width: 0; }
 h1 { font-size: 1.8rem; margin: 18px 0 12px; line-height: 1.25; }
 h2 { font-size: 1.2rem; margin: 1.4em 0 0.4em; line-height: 1.3; }
+h2::before { content: ""; display: block; width: 2.2em; height: 4px; margin-bottom: 7px; background: var(--red); }
+#main h2:nth-of-type(3n+2)::before { background: var(--green); }
+#main h2:nth-of-type(3n)::before { background: var(--blue); }
 p { margin: 0 0 1em; }
 .lead { font-size: 1.05rem; }
 table { border-collapse: collapse; margin: 0 0 1em; font-size: 0.92rem; }
 td { text-align: left; vertical-align: top; padding: 5px 10px 5px 0; border-top: 1px solid var(--rule); }
 td:first-child { font-weight: bold; white-space: nowrap; }
 .cta { margin: 1.2em 0; }
-.cta .button, .cta .button:visited { display: inline-block; margin: 0 8px 8px 0; padding: 7px 13px; border: 1px solid var(--rule); border-radius: 3px; background: var(--paper); color: var(--orange); font: bold 0.8rem var(--sans); text-decoration: none; white-space: nowrap; }
-.cta .button:hover, .cta .button:focus-visible { background: var(--orange); color: var(--paper); }
+.cta .button, .cta .button:visited { display: inline-block; margin: 0 8px 8px 0; padding: 7px 13px; border: 2px solid var(--ink); border-radius: 3px; background: var(--paper); color: var(--ink); font: bold 0.8rem var(--sans); text-decoration: none; white-space: nowrap; }
+.cta .button:nth-of-type(1) { border-color: var(--red); }
+.cta .button:nth-of-type(2) { border-color: var(--green); }
+.cta .button:nth-of-type(3) { border-color: var(--blue); }
+.cta .button:nth-of-type(1):hover, .cta .button:nth-of-type(1):focus-visible { background: var(--red); color: var(--paper); }
+.cta .button:nth-of-type(2):hover, .cta .button:nth-of-type(2):focus-visible { background: var(--green); color: var(--ink); }
+.cta .button:nth-of-type(3):hover, .cta .button:nth-of-type(3):focus-visible { background: var(--blue); color: var(--paper); }
 .updated { font: 0.72rem var(--sans); color: var(--muted); margin-top: 18px; }
 #footer { padding: 14px 24px 24px; border-top: 4px double var(--rule); font: 0.7rem var(--sans); color: var(--muted); }
 #footer p { margin: 4px 0 8px; }
